@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+    </ul>
+
+    <h2>Каталог</h2>
+
+    <select id="categoryFilter">
+        <option value="all">Все</option>
+        <option value="уход">Уход</option>
+        <option value="косметика">Косметика</option>
+    </select>
+
+    <br><br>
+
+    <div class="product" data-category="уход" data-name="Увлажняющий крем" data-price="1200">
+        <a href="product1.html">
+            <img src="img/cream.jpg" alt="Увлажняющий крем" width="150">
+        </a>
+        <br>
+        <a href="product1.html">Увлажняющий крем</a>
+        <p>Цена: 1200 руб.</p>
+        <button class="add-to-cart">Добавить в корзину</button>
+    </div>
+
+    <br>
+
+    <div class="product" data-category="косметика" data-name="Помада" data-price="800">
+        <a href="product2.html">
+            <img src="img/lipstick.jpg" alt="Матовая помада" width="150">
+        </a>
+        <br>
+        <a href="product2.html">Помада</a>
+        <p>Цена: 800 руб.</p>
+        <button class="add-to-cart">Добавить в корзину</button>
+    </div>
+
+    <br>
+
+    <div id="cart">
+        <h3>Корзина</h3>
+        <ul id="cartItems"></ul>
+        <p id="total">Итого: 0 руб.</p>
+        <button id="clearCart">Очистить корзину</button>
+        <button id="payButton">Оплатить</button>
+    </div>
+
+    <br>
+    <hr>
+
+    <footer>
+        <p>&copy; Все права защищены</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

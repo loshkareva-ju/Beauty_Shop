@@ -1,0 +1,57 @@
+body {
+    background-color: rgb(255, 233, 189);
+}
+
+ul.menu {
+    list-style-type: none; 
+    padding: 0;
+}
+.menu a {
+    color: rgb(139, 69, 19);       
+    font-size: 18px;
+    font-style: normal;
+    text-decoration: none;
+}
+
+.product-heading {
+    color: black;
+    font-size: 18px;
+    font-weight: 400;
+    background-color: rgb(245, 245, 220);  
+}
+
+
+.short-description {
+    color: rgb(85, 107, 47);      
+    font-size: 14px;
+    font-style: italic;
+    line-height: 16px;
+}
+
+.full-description {
+    color: rgb(47, 79, 79);      
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+}
+
+.characteristics {
+    list-style-image: url('img/marker.jpg'); 
+    color: rgb(105, 105, 105);              
+    font-size: 15px;
+}
+
+#cart {
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 300px;
+    background-color: rgb(255, 255, 250);
+}
+#cart h3 {
+    margin-top: 0;
+}
+#cart button {
+    margin-right: 5px;
+}
